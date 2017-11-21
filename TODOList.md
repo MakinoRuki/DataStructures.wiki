@@ -1,4 +1,4 @@
-**可持久化线段树**
+**可持久化线段树**\n
 _平衡二叉树(treap，size balanced tree， **splay**)_
 **可持久化treap**
 **splay**
